@@ -71,7 +71,7 @@ The plugin comes with skills that teach your agent how to work with Better Stack
 
 **Set up**
 
-- **setup-cloud**: from nothing to a running server with its metrics in Better Stack.
+- **setup-cloud**: from scratch to a running server with its metrics in Better Stack.
 - **setup-observability**: send logs, metrics and traces from your apps, hosts or clusters.
 - **setup-errors**: send exceptions from your app.
 - **setup-rum**: track page views, web vitals and sessions on your website.
